@@ -1,0 +1,223 @@
+/* 🌿 GLOBAL STYLES */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #ECF4E8;
+  color: #1e1e1e;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: #205c38;
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  color: #205c38;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #8bbebe;
+}
+
+/* 🌸 NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background-color: #CBF3BB;
+  border-bottom: 2px solid #A7D3D2;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #205c38;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  font-weight: 500;
+  color: #1e1e1e;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  background-color: #A7D3D2;
+  color: #fff;
+}
+
+/* 🌼 HOME */
+.home {
+  text-align: center;
+  padding: 6rem 2rem 4rem;
+}
+
+.home h1 {
+  font-size: 2.3rem;
+  margin-bottom: 0.5rem;
+  color: #205c38;
+}
+
+.home span {
+  color: #297b50;
+}
+
+.home p {
+  font-size: 1.05rem;
+  color: #2e2e2e;
+  max-width: 600px;
+  margin: 1rem auto;
+}
+
+.btn-group {
+  margin-top: 2rem;
+}
+
+.btn {
+  background-color: #A7D3D2;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin: 0 0.5rem;
+  border: none;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+  background-color: #8bbebe;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #205c38;
+  border: 2px solid #205c38;
+}
+
+.btn-outline:hover {
+  background-color: #CBF3BB;
+  color: #205c38;
+}
+
+/* 🌷 SECTIONS */
+section {
+  padding: 4rem 2rem;
+  max-width: 900px;
+  margin: auto;
+  background-color: #f9fef7;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 3rem;
+}
+
+/* 🌻 PROJECTS */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.project-card {
+  background: #CBF3BB;
+  border-left: 6px solid #A7D3D2;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  background-color: #d8f7c8;
+}
+
+/* 🌿 SKILLS */
+.skills-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.skills-list li {
+  background-color: #A7D3D2;
+  color: #fff;
+  padding: 0.7rem 1.2rem;
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+/* 🌸 EXPERIENCE */
+.experience-card {
+  background-color: #CBF3BB;
+  padding: 1.5rem;
+  border-left: 5px solid #A7D3D2;
+  border-radius: 12px;
+  margin-top: 1rem;
+}
+
+.company {
+  font-weight: 600;
+  color: #205c38;
+}
+
+.duration {
+  font-size: 0.9rem;
+  color: #496d52;
+  margin-bottom: 0.5rem;
+}
+
+/* 🌼 CONTACT */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.contact-list li {
+  margin: 0.6rem 0;
+  font-weight: 500;
+  color: #205c38;
+}
+
+.contact-list a {
+  color: #205c38;
+}
+
+.contact-list a:hover {
+  color: #A7D3D2;
+}
+
+/* 🌊 FOOTER */
+.footer {
+  background-color: #A7D3D2;
+  text-align: center;
+  padding: 1.5rem;
+  color: #ffffff;
+  font-weight: 500;
+  border-top: 2px solid #c2eeee;
+  border-radius: 15px 15px 0 0;
+  box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.1);
+}
